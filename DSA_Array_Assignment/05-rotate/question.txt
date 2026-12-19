@@ -1,0 +1,5 @@
+Question 5: Left and right rotate array
+
+N, array, then non-negative K; print left and right rotations.
+
+Input format: N, array, then non-negative K; print left and right rotations.

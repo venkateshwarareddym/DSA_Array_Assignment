@@ -1,0 +1,5 @@
+Question 11: Majority element (Boyer–Moore)
+
+N then N integers; print value occurring more than N/2 times, else -1.
+
+Input format: N then N integers; print value occurring more than N/2 times, else -1.

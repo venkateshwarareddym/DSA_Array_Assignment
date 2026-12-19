@@ -1,0 +1,5 @@
+Question 3: Insert and delete at given positions
+
+N, array, insertion value and 1-based insertion position, then 1-based deletion position.
+
+Input format: N, array, insertion value and 1-based insertion position, then 1-based deletion position.

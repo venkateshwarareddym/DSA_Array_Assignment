@@ -1,0 +1,5 @@
+Question 6: Print elements occurring exactly once
+
+N then N integers; print values with frequency exactly one in original order.
+
+Input format: N then N integers; print values with frequency exactly one in original order.

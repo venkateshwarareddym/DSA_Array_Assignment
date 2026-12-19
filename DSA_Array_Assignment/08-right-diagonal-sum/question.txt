@@ -1,0 +1,5 @@
+Question 8: Sum of right (secondary) diagonal
+
+N (1..100), then N rows of N matrix integers.
+
+Input format: N (1..100), then N rows of N matrix integers.

@@ -1,0 +1,5 @@
+Question 7: Two Sum — return indices
+
+N, N integers, target; print zero-based indices of the unique pair.
+
+Input format: N, N integers, target; print zero-based indices of the unique pair.

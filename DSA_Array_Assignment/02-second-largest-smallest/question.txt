@@ -1,0 +1,5 @@
+Question 2: Second largest and second smallest distinct values
+
+N then N integers; print second largest followed by second smallest distinct value.
+
+Input format: N then N integers; print second largest followed by second smallest distinct value.

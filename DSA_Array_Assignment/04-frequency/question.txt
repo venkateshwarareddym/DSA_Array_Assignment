@@ -1,0 +1,5 @@
+Question 4: Frequency of each element
+
+N then N integers; print each distinct value and count in first-appearance order.
+
+Input format: N then N integers; print each distinct value and count in first-appearance order.

@@ -1,0 +1,5 @@
+Question 9: Maximum sum contiguous subarray
+
+N then N integers; print maximum non-empty contiguous subarray sum.
+
+Input format: N then N integers; print maximum non-empty contiguous subarray sum.

@@ -1,0 +1,5 @@
+Question 10: Reverse array in-place
+
+N then N integers; reverse using two pointers.
+
+Input format: N then N integers; reverse using two pointers.

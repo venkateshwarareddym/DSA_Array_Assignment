@@ -1,0 +1,5 @@
+Question 1: Remove duplicate elements
+
+N then N integers; retain first occurrence of each value.
+
+Input format: N then N integers; retain first occurrence of each value.

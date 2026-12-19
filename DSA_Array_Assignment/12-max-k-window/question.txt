@@ -1,0 +1,5 @@
+Question 12: Maximum sum of K consecutive elements
+
+N K, then N non-negative integers; print max K-window sum, or -1 if N<K.
+
+Input format: N K, then N non-negative integers; print max K-window sum, or -1 if N<K.
